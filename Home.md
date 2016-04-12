@@ -21,10 +21,9 @@ The individual contribution is calculated by counting the successful and failed 
 The final grade is composed with 50% of the team's grade and 50% of that grade modulated by individual contribution.
 Example:
 
-`+---------+-----------+-----+-------------+--------------------------`
-`|User     | Guesses   |     | Grade factor| grade*(0.5+gradefactor/2)`
-`|Peter    | 4         |50   |        1    | grade * 1`
-`|John     | 3         |26.5 |        0.53 | grade * 0.765`
-`|Rob      | 1         |12.5 |        0.25 | grade * 0.625`
-`+---------+-----------+-----+-------------|--------------------------`
-`|Total    | 8         | 100 |`
+
+|User     | Guesses   |     | Grade factor| grade*(0.5+gradefactor/2)
+|Peter    | 4         |50   |        1    | grade * 1
+|John     | 3         |26.5 |        0.53 | grade * 0.765
+|Rob      | 1         |12.5 |        0.25 | grade * 0.625
+|Total    | 8         | 100 |
