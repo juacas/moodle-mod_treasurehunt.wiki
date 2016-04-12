@@ -18,18 +18,3 @@ For all these schemas optionally:
 Penalization is expressed in % of the grade. Per example, if penalization is 5, a player with 3 failures will penalize his grade by 15%, that is, will receive 85% of the grade calculated by the rest of the criteria.
 
 
-## Team mode
-When playing by teams the individual grades is modulated by the contribution of each player.
-The individual contribution is calculated by counting the successful and failed guesses of each member and extrapolating the resulting grade proportionally.
-The final grade is composed with 50% of the team's grade and 50% of that grade modulated by individual contribution.
-Example:
-
-
-|User     | Guesses   |     | Grade factor| grade*(0.5+gradefactor/2)|
-|---------|:---------:|----:|:-----------:|:------------------------:|
-|Peter    | 4         |50   |        1    | grade * 1|
-|John     | 3         |26.5 |        0.53 | grade * 0.765|
-|Rob      | 1         |12.5 |        0.25 | grade * 0.625|
-|Total    | 8         | 100 |             |              |
-
-
