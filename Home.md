@@ -3,7 +3,7 @@ Welcome to the moodle-mod_scavenger wiki!
 # Grading of the module
 The module should produce a grade for every student running the hunt.
 The proposed schema is:
-## Grading por individuals
+## Grading for individuals
 Choose from:
 - [ ] Grade
  from time: the winner of the hunt marks the best time. The grade is calculated by interpolating the finishing time being 50 the end time of the hunt and 100 the best finishing time. The players that did not finish the hunt receive a grade under 50 calculated just by the number of riddles solved.
