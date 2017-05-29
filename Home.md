@@ -1,4 +1,29 @@
-Welcome to the moodle-mod_scavenger wiki!
+# Treasurehunt
+## Outdoor treasure-chases with geolocation.
+This module for Moodle allows to organize outdoor-serious-games with your students.
+TreasureHunt implements a browser-based play application (no need to install any native app) and a geographical editor for encoding the stages of the game.
+The game can be configured with a range of options that makes the module to be very flexible and useful in many situations: individual/team, moving/desktop-marking, scoring from time, position, completion, etc.
+
+Installation
+=============
+
+1. unzip, and copy into Moodle's /mod folder
+2. visit administration page to install module
+3. configure default settings for your site
+4. use in any course as wished
+
+
+Operation
+==========
+
+1. create an instance of the activity
+2. create one or more roads to be followed by your "hunters"
+3. create a set of stages in each road.
+4. draw the location of the stages with th buil-in GIS editor
+5. write smart and educational clues that point to the next stage. Optinally, write a multiple-chice question to double-check the discovery of the stage
+6. select the modality of the treasure hunt: individual or grouped (you will need to create the groups and groupings of students).
+7. adjust the grading method and penalizations.
+8. let your students play the game.
 
 # Grading of the module
 The module should produce a grade for every student (or team) running the hunt.
@@ -11,10 +36,7 @@ Choose from:
 
 - [ ] Grade from position: The score is calculated by interpolating the position in the ranking, being 100 the score for the first player and 50 for the last player. The players that did not finish the hunt receive a grade under 50 calculated just by the number of riddles solved.
 
-
 For all these schemas optionally:
 [ ] Penalize failures. _____ penalization.
 
 Penalization is expressed in % of the grade. Per example, if penalization is 5, a player with 3 failures will penalize his grade by 15%, that is, will receive 85% of the grade calculated by the rest of the criteria.
-
-
