@@ -3,6 +3,8 @@
 This module for Moodle allows to organize outdoor-serious-games with your students.
 TreasureHunt implements a browser-based play application (no need to install any native app) and a geographical editor for encoding the stages of the game.
 The game can be configured with a range of options that makes the module to be very flexible and useful in many situations: individual/team, moving/desktop-marking, scoring from time, position, completion, etc.
+A descriptive page and brief tutorial are available at https://juacas.github.io/moodle-mod_treasurehunt 
+Please let me know if further instructions are needed. I also encourage you to participate in the forum about the module  at https://moodle.org/mod/forum/discuss.php?d=354875 and the bug tracker if you find issues (All these links are in the page of the module at https://moodle.org/plugins/mod_treasurehunt )
 
 Installation
 =============
